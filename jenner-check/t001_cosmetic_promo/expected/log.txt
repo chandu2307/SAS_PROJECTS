@@ -1,0 +1,81 @@
+NOTE: Jenner v1.5.37 (build v1.5.37+886f95a5f1.20260717T051227Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.customer_base
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote work.customer_base (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.transaction_table_202001
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote work.transaction_table_202001 (11 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.promotion_history
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote work.promotion_history (12 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Fileref F_O_1 cleared.
+NOTE: Fileref F_O_1 assigned to ./output/Campaign_Group.csv.
+NOTE: Fileref F_O_2 assigned to ./output/Final_Summary_Report.xls.
+NOTE: PROC SQL 
+
+NOTE: Table Eligible_Customers created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=Eligible_Customers
+
+NOTE: PROC PRINT completed: 8 observations printed, 7 variables
+NOTE: PROC SURVEYSELECT data=work.Eligible_customers
+
+NOTE: PROC SURVEYSELECT completed.
+NOTE: PROC PRINT data=work.Campaign_Control_Group
+
+NOTE: PROC PRINT completed: 8 observations printed, 9 variables
+NOTE: PROC SQL 
+
+NOTE: View work.Campaign_Group created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.Campaign_Group
+
+NOTE: PROC PRINT completed: 3 observations printed, 10 variables
+NOTE: PROC SQL 
+
+NOTE: View post_promotion_data created.
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_no_of_promo_codes.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SQL 
+
+NOTE: View send_promo_codes created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: View final_rebate_data created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.Campaign_Group
+
+NOTE: PROC PRINT completed: 3 observations printed, 10 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_no_of_promo_codes.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=send_promo_codes
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables
+NOTE: PROC PRINT data=final_rebate_data
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables
+NOTE: ODS EXCEL: wrote workbook to /tmp/work/<run-id>/Final_Summary_Report.xlsx (typed cells from IR).

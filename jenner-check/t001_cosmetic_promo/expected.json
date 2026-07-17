@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-07-17T11:50:07Z",
+  "_captured_run_id": "r_4cc696b70ebb49d09a7c8f16f3d57c18",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table Eligible_Customers created.",
+    "NOTE: PROC SURVEYSELECT completed.",
+    "NOTE: View work.Campaign_Group created.",
+    "NOTE: View final_rebate_data created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR",
+    "WARNING:"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

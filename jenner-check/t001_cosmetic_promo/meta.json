@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cosmetic_promo",
+  "source_file": "Cosmetic_product_promotion.sas",
+  "source_blob_sha": "2241b002b87c3867767babafd02c1624d9b2ed25",
+  "source_commit": "a70961aa2df5de82336f36beb7ae88246dd6ae1a",
+  "notes": "Credit-card marketing-campaign pipeline (PROC SQL joins/views, PROC SURVEYSELECT SRS sampling, PROC FREQ, ODS CSV/EXCEL multi-sheet report). Substitution: built mock work.customer_base/transaction_table_202001/promotion_history datasets in autoexec (exact columns the script reads); omitted the author's no-op session-cleanup 'proc datasets delete _all_/memtype=view'; rewrote the SAS-Studio outputdir and the two ODS destinations (F_O_1 csv, F_O_2 excel filerefs) to quoted relative paths. All PROC logic verbatim."
+}
